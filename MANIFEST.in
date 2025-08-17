@@ -1,0 +1,20 @@
+include README.md
+include requirements.txt
+include LICENSE
+include *.py
+include *.txt
+include *.md
+recursive-include examples *
+recursive-include docs *
+recursive-exclude * __pycache__
+recursive-exclude * *.pyc
+recursive-exclude * *.pyo
+recursive-exclude * *.pyd
+recursive-exclude * .git*
+recursive-exclude * .DS_Store
+recursive-exclude * Thumbs.db
+recursive-exclude * *.log
+recursive-exclude * venv*
+recursive-exclude * .venv*
+recursive-exclude * env*
+recursive-exclude * .env*

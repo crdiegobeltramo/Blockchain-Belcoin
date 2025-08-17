@@ -23,8 +23,38 @@ Belcoin es una implementación completa de blockchain inspirada en Bitcoin, desa
 
 ## Instalación
 
-1. Clona este repositorio
-2. Instala las dependencias:
+### Opción 1: Instalación Rápida (Recomendada)
+
+**Windows:**
+```bash
+# Hacer doble clic en run.bat
+# O ejecutar desde la línea de comandos:
+run.bat
+```
+
+**Linux/Mac:**
+```bash
+# Dar permisos de ejecución:
+chmod +x run.sh
+
+# Ejecutar:
+./run.sh
+```
+
+### Opción 2: Instalación Avanzada
+
+1. Clona este repositorio:
+```bash
+git clone https://github.com/tu_usuario/belcoin-blockchain.git
+cd belcoin-blockchain
+```
+
+2. Ejecuta el instalador avanzado:
+```bash
+python installer.py
+```
+
+3. O instala manualmente:
 ```bash
 pip install -r requirements.txt
 ```
@@ -33,17 +63,72 @@ pip install -r requirements.txt
 
 ### Ejecutar el nodo principal:
 ```bash
+# Opción 1: Directamente
 python main.py
+
+# Opción 2: Si instalaste como paquete
+belcoin
+
+# Opción 3: Usando los scripts de ejecución
+# Windows: run.bat
+# Linux/Mac: ./run.sh
 ```
 
-### Ejecutar un nodo minero:
+### Ejecutar demostraciones:
 ```bash
-python miner.py
+# Demostración básica
+python demo.py
+
+# Si instalaste como paquete
+belcoin-demo
+
+# Ejemplos avanzados
+python examples.py
 ```
 
-### Ejecutar la interfaz web:
+### Ejecutar tests:
 ```bash
-python web_interface.py
+# Test de la API
+python test_api.py
+
+# Si instalaste como paquete
+belcoin-test
+```
+
+## Opciones de Instalación Avanzadas
+
+### 1. Instalación como Paquete Python
+```bash
+# Instalar en modo desarrollo
+pip install -e .
+
+# Ahora puedes usar los comandos:
+belcoin          # Iniciar nodo
+belcoin-demo     # Ejecutar demostración
+belcoin-test     # Ejecutar tests
+```
+
+### 2. Crear Ejecutable Standalone
+```bash
+# Usar el script de construcción
+python build.py executable
+
+# O manualmente con PyInstaller
+pip install pyinstaller
+pyinstaller --onefile --name belcoin main.py
+```
+
+### 3. Crear Instalador de Windows
+```bash
+# Requiere NSIS instalado
+python installer.py
+# Selecciona opción 3
+```
+
+### 4. Crear Versión Portable
+```bash
+python installer.py
+# Selecciona opción 4
 ```
 
 ## Estructura del Proyecto
@@ -55,7 +140,12 @@ python web_interface.py
 - `miner.py` - Algoritmo de minería PoW
 - `network.py` - Comunicación entre nodos
 - `main.py` - Nodo principal de la red
-- `web_interface.py` - Interfaz web para visualizar la blockchain
+- `api.py` - API REST para interactuar con la blockchain
+- `demo.py` - Demostraciones del sistema
+- `examples.py` - Ejemplos de uso programático
+- `installer.py` - Instalador avanzado
+- `build.py` - Script de construcción
+- `run.bat` / `run.sh` - Scripts de ejecución rápida
 
 ## API Endpoints
 

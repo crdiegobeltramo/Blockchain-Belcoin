@@ -3,6 +3,8 @@ import threading
 from typing import Optional, Callable
 from blockchain import Blockchain
 from wallet import Wallet
+from block import Block
+from transaction import Transaction
 
 class Miner:
     """
